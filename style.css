@@ -1,0 +1,302 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f7f7f7;
+}
+
+.header {
+  background: #228B22;
+  color: #fff;
+  padding: 12px 0;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* nav */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar .active {
+  color: #ffd700;
+}
+
+/* mobile menu */
+.menu-btn {
+  display: none;
+  color: #fff;
+  font-size: 1.9rem;
+  cursor: pointer;
+}
+
+
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://static.investindia.gov.in/s3fs-public/2019-02/Blog%20Image.jpg") center/cover no-repeat;
+}
+
+.hero-content h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  margin-bottom: 25px;
+}
+
+
+.btn {
+  background: #ece7cd;
+  color: #228B22;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e6c200;
+}
+
+/* page title */
+.section-title,
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 30px auto;
+  color: #2e7d32;
+}
+
+/* crops  */
+.content {
+  width: 92%;
+  margin: 40px auto;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.column {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.column:hover {
+  transform: translateY(-5px);
+}
+
+.column img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.column i {
+  font-size: 2.4rem;
+  color: #2e7d32;
+  margin: 10px 0;
+}
+
+.column h2 {
+  font-size: 1.3rem;
+}
+
+.column p {
+  font-size: 0.95rem;
+  margin: 10px 0;
+}
+
+.column a {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.column a:hover {
+  background: #1b5e20;
+}
+
+/* grid tips + market */
+.grid {
+  width: 92%;
+  margin: auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* contact page */
+.contact-container {
+  width: 90%;
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.contact-btn {
+  width: 100%;
+  background: #27ae60;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.footer {
+  background: #228B22;
+  color: white;
+  text-align: center;
+  padding: 18px 0;
+}
+
+/* social icons */
+.social-links a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1.3rem;
+}
+
+/* responsive — mobile */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .navbar {
+    position: absolute;
+    right: 15px;
+    top: 65px;
+    background: #196619;
+    width: 180px;
+    border-radius: 8px;
+    display: none;
+  }
+
+  .navbar.open {
+    display: block;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .column {
+    padding: 15px;
+  }
+
+  .contact-container {
+    width: 85%;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 8px 18px;
+  }
+
+  .column img {
+    height: 140px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+}
